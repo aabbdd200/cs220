@@ -1,3 +1,7 @@
+Abdelrahman Haitham 
+2241148076
+
+
 Script started on 2026-11-30 12:39:40+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="72" LINES="24"]
 [?2004habdi_2006@abdi06:~/Desktop/cs220$ git clone [7mgit@github.com:KUCS220/220-p[27m[7mr[27m[7mogramming-in-c-and-unix-lab10-aabbdd200.git[27m[Agit@github.com:KUCS220/220-programming-in-c-and-unix-lab10-aabbdd200.git
 [?2004lCloning into '220-programming-in-c-and-unix-lab10-aabbdd200'...
@@ -16,4 +20,246 @@ Receiving objects:  25% (1/4)Receiving objects:  50% (2/4)Receiving objects:  
 [93mdone
 
 echo[m[95m [m[93m"[m[38;5;81m$fact[m[93m"[m[24;55H27,12[9CBot[23;12H[?25h[?25l[24;56H6,0-1[22;1H[?25h[?25l[24;56H5,4  [21;4H[?25h[?25l[24;45H~@k[21;4H[24;45H   [20;12H[24;56H4,12[20;12H[?25h[?25l[19;12H[38;5;81m[46m([8C)[m[24;56H3[19;12H[?25h[?25l[38;5;81m([8C)[m[24;56H2[18;12H[?25h[?25l[24;56H1,0-1[17;1H[?25h[?25l[24;56H0,3  [16;3H[?25h[?25l[24;55H19,6[15;6H[?25h[?25l[24;45H~@k[15;6H[24;45H   [14;4H[24;56H8,4[14;4H[?25h[?25l[24;56H7,0-1[13;1H[?25h[?25l[24;56H6,4  [12;4H[?25h[?25l[24;56H5,10[11;10H[?25h[?25l[24;56H4,12[10;12H[?25h[?25l[24;56H3[9;12H[?25h[?25l[24;45H~@k[9;12H[24;45H   [8;12H[24;56H2[8;12H[?25h[?25l[24;56H1[7;12H[?25h[?25l[24;56H0,0-1[6;1H[?25h[?25l[1;23r[1;1H[L[1;24r[1;1H[96m# lab11[m[24;55H[K[24;55H9,2[11C75%[6;2H[?25h[?25l[1;23r[1;1H[L[1;24r[1;1H[96m# Your ID[m[24;55H[K[24;55H8,10[10C50%[6;10H[?25h[?25l[1;23r[1;1H[L[1;24r[1;1H[96m# Your Name[m[24;55H[K[24;55H7,12[10C25%[6;12H[?25h[?25l[1;23r[1;1H[L[1;24r[1;1H[96m#!/bin/bash[m[24;55H[K[24;55H6,12[10CTop[6;12H[?25h[?25l[24;55H5,0-1[5;1H[?25h[?25l[24;55H4,7  [4;7H[?25h[?25l[24;45H~@k[4;7H[24;45H   [3;9H[24;55H3,9[3;9H[?25h[?25l[24;55H2,11[2;11H[?25h[?25l[24;55H1[1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H^[[1;11H[24;45H  [1;11H[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45Hi[1;11H[24;45H [1;11H[24;1H[1m-- INSERT --[m[24;55H[K[24;55H1,11[10CTop[1;11H[?25h[?25l[24;55H2[2;11H[?25h[?25l[96me[m[2;11H[K[24;58H0[2;10H[?25h[?25l[24;58H1[2;11H[?25h[?25l[2;10H[K[24;58H0[2;10H[?25h[?25l[2;9H[K[24;57H9 [2;9H[?25h[?25l[2;8H[K[24;57H8[2;8H[?25h[?25l[2;7H[K[24;57H7[2;7H[?25h[?25l[2;6H[K[24;57H6[2;6H[?25h[?25l[2;5H[K[24;57H5[2;5H[?25h[?25l[2;4H[K[24;57H4[2;4H[?25h[?25l[2;3H[K[24;57H3[2;3H[?25h[?25l[96mA[m[24;57H4[2;4H[?25h[?25l[96mb[m[24;57H5[2;5H[?25h[?25l[96md[m[24;57H6[2;6H[?25h[?25l[96me[m[24;57H7[2;7H[?25h[?25l[96ml[m[24;57H8[2;8H[?25h[?25l[96mr[m[24;57H9[2;9H[?25h[?25l[96ma[m[24;57H10[2;10H[?25h[?25l[96mh[m[24;58H1[2;11H[?25h[?25l[96mm[m[24;58H2[2;12H[?25h[?25l[96ma[m[24;58H3[2;13H[?25h[?25l[96mn[m[24;58H4[2;14H[?25h[?25l[96m [m[24;58H5[2;15H[?25h[?25l[96mH[m[24;58H6[2;16H[?25h[?25l[96ma[m[24;58H7[2;17H[?25h[?25l[96mi[m[24;58H8[2;18H[?25h[?25l[96mt[m[24;58H9[2;19H[?25h[?25l[96mh[m[24;57H20[2;20H[?25h[?25l[96ma[m[24;58H1[2;21H[?25h[?25l[96mm[m[24;58H2[2;22H[?25h[?25l[24;55H3,10[3;10H[?25h[?25l[3;9H[K[24;57H9 [3;9H[?25h[?25l[3;8H[K[24;57H8[3;8H[?25h[?25l[3;7H[K[24;57H7[3;7H[?25h[?25l[3;6H[K[24;57H6[3;6H[?25h[?25l[3;5H[K[24;57H5[3;5H[?25h[?25l[3;4H[K[24;57H4[3;4H[?25h[?25l[3;3H[K[24;57H3[3;3H[?25h[?25l[96m2[m[24;57H4[3;4H[?25h[?25l[96m2[m[24;57H5[3;5H[?25h[?25l[96m4[m[24;57H6[3;6H[?25h[?25l[96m1[m[24;57H7[3;7H[?25h[?25l[96m1[m[24;57H8[3;8H[?25h[?25l[96m4[m[24;57H9[3;9H[?25h[?25l[96m8[m[24;57H10[3;10H[?25h[?25l[96m0[m[24;58H1[3;11H[?25h[?25l[96m7[m[24;58H2[3;12H[?25h[?25l[96m6[m[24;58H3[3;13H[?25h[?25l[3;12H[K[24;58H2[3;12H[?25h[?25l[3;11H[K[24;58H1[3;11H[?25h[?25l[96m6[m[24;58H2[3;12H[?25h[?25l[3;11H[K[24;58H1[3;11H[?25h[?25l[96m7[m[24;58H2[3;12H[?25h[?25l[96m6[m[24;58H3[3;13H[?25h[?25l[24;55H4,8 [4;8H[?25h[?25l[4;7H[K[24;57H7[4;7H[?25h[?25l[96m0[m[24;57H8[4;8H[?25h[?25l[24;55H1[1;8H[?25h[24;1H[K[1;7H[?25l[24;45H^[[1;7H[24;45H  [1;8H[24;55H1,7[11CTop[1;7H[?25h[?25l[24;45H:[1;7H[24;45H[K[24;1H:[?25hwq[?25l[?2004l[>4;m"script1.sh" [New] 27L, 372B written[23;2t[23;1t
-[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004habdi_2006@abdi06:~/Desktop/cs220$ git sstatus[1P
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004habdi_2006@abdi06:~/Desktop/cs220$ git sstatus[1Ptatus[C[C[C[C
+[?2004lOn branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mdeleted:    220.txt[m
+	[31mdeleted:    lab07.txt[m
+	[31mdeleted:    lab08.txt[m
+	[31mdeleted:    test.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31m220-programming-in-c-and-unix-lab02-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab04-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab05-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab06-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab07-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab08-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab09-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab10-aabbdd200/[m
+	[31mlab02.txt[m
+	[31mlab06.txt[m
+	[31mlab10.txt[m
+	[31mrecord.c[m
+	[31mscript1.sh[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git add
+[?2004lNothing specified, nothing added.
+[33mhint: Maybe you wanted to say 'git add .'?[m
+[33mhint: Turn this message off by running[m
+[33mhint: "git config advice.addEmptyPathspec false"[m
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git commit -m "lan[Kb10mfr[K[K[K fectorial"
+[?2004lOn branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mdeleted:    220.txt[m
+	[31mdeleted:    lab07.txt[m
+	[31mdeleted:    lab08.txt[m
+	[31mdeleted:    test.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31m220-programming-in-c-and-unix-lab02-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab04-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab05-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab06-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab07-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab08-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab09-aabbdd200/[m
+	[31m220-programming-in-c-and-unix-lab10-aabbdd200/[m
+	[31mlab02.txt[m
+	[31mlab06.txt[m
+	[31mlab10.txt[m
+	[31mrecord.c[m
+	[31mscript1.sh[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git commit -m "lab10 fectorial"[Kgit add .
+[?2004lwarning: adding embedded git repository: 220-programming-in-c-and-unix-lab02-aabbdd200
+[33mhint: You've added another git repository inside your current repository.[m
+[33mhint: Clones of the outer repository will not contain the contents of[m
+[33mhint: the embedded repository and will not know how to obtain it.[m
+[33mhint: If you meant to add a submodule, use:[m
+[33mhint: [m
+[33mhint: 	git submodule add <url> 220-programming-in-c-and-unix-lab02-aabbdd200[m
+[33mhint: [m
+[33mhint: If you added this path by mistake, you can remove it from the[m
+[33mhint: index with:[m
+[33mhint: [m
+[33mhint: 	git rm --cached 220-programming-in-c-and-unix-lab02-aabbdd200[m
+[33mhint: [m
+[33mhint: See "git help submodule" for more information.[m
+warning: adding embedded git repository: 220-programming-in-c-and-unix-lab04-aabbdd200
+warning: adding embedded git repository: 220-programming-in-c-and-unix-lab05-aabbdd200
+warning: adding embedded git repository: 220-programming-in-c-and-unix-lab06-aabbdd200
+warning: adding embedded git repository: 220-programming-in-c-and-unix-lab07-aabbdd200
+warning: adding embedded git repository: 220-programming-in-c-and-unix-lab08-aabbdd200
+warning: adding embedded git repository: 220-programming-in-c-and-unix-lab09-aabbdd200
+warning: adding embedded git repository: 220-programming-in-c-and-unix-lab10-aabbdd200
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git add .commit -m "lab10 fectorial"
+[?2004l[master 3372e23] lab10 fectorial
+ 16 files changed, 977 insertions(+), 543 deletions(-)
+ create mode 160000 220-programming-in-c-and-unix-lab02-aabbdd200
+ create mode 160000 220-programming-in-c-and-unix-lab04-aabbdd200
+ create mode 160000 220-programming-in-c-and-unix-lab05-aabbdd200
+ create mode 160000 220-programming-in-c-and-unix-lab06-aabbdd200
+ create mode 160000 220-programming-in-c-and-unix-lab07-aabbdd200
+ create mode 160000 220-programming-in-c-and-unix-lab08-aabbdd200
+ create mode 160000 220-programming-in-c-and-unix-lab09-aabbdd200
+ create mode 160000 220-programming-in-c-and-unix-lab10-aabbdd200
+ create mode 100644 lab02.txt
+ create mode 100644 lab06.txt
+ delete mode 100644 lab07.txt
+ delete mode 100644 lab08.txt
+ create mode 100644 lab10.txt
+ rename 220.txt => record.c (100%)
+ create mode 100644 script1.sh
+ delete mode 100644 test.txt
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git push
+[?2004lEnumerating objects: 7, done.
+Counting objects:  14% (1/7)Counting objects:  28% (2/7)Counting objects:  42% (3/7)Counting objects:  57% (4/7)Counting objects:  71% (5/7)Counting objects:  85% (6/7)Counting objects: 100% (7/7)Counting objects: 100% (7/7), done.
+Delta compression using up to 4 threads
+Compressing objects:  16% (1/6)Compressing objects:  33% (2/6)Compressing objects:  50% (3/6)Compressing objects:  66% (4/6)Compressing objects:  83% (5/6)Compressing objects: 100% (6/6)Compressing objects: 100% (6/6), done.
+Writing objects:  16% (1/6)Writing objects:  33% (2/6)Writing objects:  66% (4/6)Writing objects:  83% (5/6)Writing objects: 100% (6/6)Writing objects: 100% (6/6), 46.50 KiB | 2.91 MiB/s, done.
+Total 6 (delta 2), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas:   0% (0/2)[Kremote: Resolving deltas:  50% (1/2)[Kremote: Resolving deltas: 100% (2/2)[Kremote: Resolving deltas: 100% (2/2), done.[K
+To github.com:aabbdd200/cs220.git
+   89c6e02..3372e23  master -> master
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git add sh[Kcript2.xh[K[Ksh
+[?2004lfatal: pathspec 'script2.sh' did not match any files
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git add script2.sh[1P.sh1.sh
+[?2004l[?2004habdi_2006@abdi06:~/Desktop/cs220$ git commit '[K"dk[K[KLAb[K[Kab [K10 factorial Abdelrahma n Haitham 2241148076"
+[?2004lerror: pathspec 'Lab10 factorial Abdelrahman Haitham 2241148076' did not match any file(s) known to git
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ [7mgit commit -m "Lab10 factorial[27m
+[7mAbdelrahman Haitham 2241148076"[27m[A[C[C[Cgit commit -m "Lab10 factorial
+Abdelrahman Haitham 2241148076"
+[?2004lOn branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+  (commit or discard the untracked or modified content in submodules)
+	[31mmodified:   220-programming-in-c-and-unix-lab02-aabbdd200[m (untracked content)
+	[31mmodified:   220-programming-in-c-and-unix-lab04-aabbdd200[m (untracked content)
+	[31mmodified:   220-programming-in-c-and-unix-lab05-aabbdd200[m (untracked content)
+	[31mmodified:   220-programming-in-c-and-unix-lab07-aabbdd200[m (modified content, untracked content)
+	[31mmodified:   220-programming-in-c-and-unix-lab08-aabbdd200[m (untracked content)
+	[31mmodified:   lab10.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git add[K[K[Kpush
+[?2004lEverything up-to-date
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ git commit [K[K[K[K[K[K[Kcli[Kone [7mgit@github.com:KUCS220/220-p[27m[7mr[27m[7mogramming-in-c-and-unix-lab10-aabbdd200.git[27m[Agit@github.com:KUCS220/220-programming-in-c-and-unix-lab10-aabbdd200.git
+[?2004lfatal: destination path '220-programming-in-c-and-unix-lab10-aabbdd200' already exists and is not an empty directory.
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ cd
+[?2004l[?2004habdi_2006@abdi06:~$ ls
+[?2004lDesktop    Downloads  Music	Public	snap	   Videos
+Documents  Lab01.txt  Pictures	s4	Templates
+[?2004habdi_2006@abdi06:~$ ls d[K[K[K[Kcd ..
+[?2004l[?2004habdi_2006@abdi06:/home$ ls
+[?2004labdi_2006
+[?2004habdi_2006@abdi06:/home$ cd A[Kabdi_2006
+[?2004l[?2004habdi_2006@abdi06:~$ ls
+[?2004lDesktop    Downloads  Music	Public	snap	   Videos
+Documents  Lab01.txt  Pictures	s4	Templates
+[?2004habdi_2006@abdi06:~$ cd Desktop
+[?2004l[?2004habdi_2006@abdi06:~/Desktop$ ls
+[?2004l220-programming-in-c-and-unix-hw2-aabbdd200    cd	  last-semster
+220-programming-in-c-and-unix-hw4-aabbdd200    cs220
+220-programming-in-c-and-unix-lab02-aabbdd200  lab02.txt
+[?2004habdi_2006@abdi06:~/Desktop$ cd 220[K[K[Kcs220
+[?2004l[?2004habdi_2006@abdi06:~/Desktop/cs220$ ls
+[?2004l220-programming-in-c-and-unix-lab02-aabbdd200  lab02.txt
+220-programming-in-c-and-unix-lab04-aabbdd200  lab04.txt
+220-programming-in-c-and-unix-lab05-aabbdd200  Lab05.txt
+220-programming-in-c-and-unix-lab06-aabbdd200  lab06.txt
+220-programming-in-c-and-unix-lab07-aabbdd200  lab10.txt
+220-programming-in-c-and-unix-lab08-aabbdd200  record.c
+220-programming-in-c-and-unix-lab09-aabbdd200  script1.sh
+220-programming-in-c-and-unix-lab10-aabbdd200
+[?2004habdi_2006@abdi06:~/Desktop/cs220$ ls[K[Kcd 220-programming-in-c-and-unix-lab10 -aabbdd200/
+[?2004l[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ ls
+[?2004lLab10Report.txt
+[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ vi[K[K[7mvi script1.sh[27m[C[C[C[C[C[C[C[Cvi script1.sh
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;24r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[24;1H"script1.sh" [New][2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[2;1H[94m~                                                                       [3;1H~                                                                       [4;1H~                                                                       [5;1H~                                                                       [6;1H~                                                                       [7;1H~                                                                       [8;1H~                                                                       [9;1H~                                                                       [10;1H~                                                                       [11;1H~                                                                       [12;1H~                                                                       [13;1H~                                                                       [14;1H~                                                                       [15;1H~                                                                       [16;1H~                                                                       [17;1H~                                                                       [18;1H~                                                                       [19;1H~                                                                       [20;1H~                                                                       [21;1H~                                                                       [22;1H~                                                                       [23;1H~                                                                       [m[24;55H0,0-1[9CAll[1;1H[?25h[?4mP+q436f\P+q6b75\P+q6b64\P+q6b72\P+q6b6c\P+q2332\P+q2334\P+q2569\P+q2a37\P+q6b31\P$q q\[?12$p[?25l[24;45H0[1;1H[24;46H3[1;1H[24;47H0[1;1H[24;48H/[1;1H[24;49H0[1;1H[24;50Ha[1;1H[24;51H0[1;1H[24;52Ha[1;1H[24;53H/[1;1H[24;54H2[1;1H[24;45H          [1;1H[27m[23m[29m[m[H[2J[2;1H[94m~                                                                       [3;1H~                                                                       [4;1H~                                                                       [5;1H~                                                                       [6;1H~                                                                       [7;1H~                                                                       [8;1H~                                                                       [9;1H~                                                                       [10;1H~                                                                       [11;1H~                                                                       [12;1H~                                                                       [13;1H~                                                                       [14;1H~                                                                       [15;1H~                                                                       [16;1H~                                                                       [17;1H~                                                                       [18;1H~                                                                       [19;1H~                                                                       [20;1H~                                                                       [21;1H~                                                                       [22;1H~                                                                       [23;1H~                                                                       [m[24;55H0,0-1[9CAll"script1.sh" [New][1;1H[?25h[?25l[24;1H[1m-- INSERT --[m[24;14H[K[24;55H0,1[11CAll[1;1H[96m#!/bin/bash
+# Your Name[m[2;12H[K[3;1H[96m# Your ID[m[3;10H[K[4;1H[96m# lab11[m[4;8H[K[5;1H[K[6;1H[93mif [[m [93m"[m[38;5;81m$#[m[93m"[m [93m-ne[m [95m1[m [6;17H[K[6;17H[?25h[?25l[93m];[m [93mthen[m
+    [93mecho[m[95m [m[93m"[m[95mError: Provide one integer argument.[m[93m"[m[7;48H[K[8;1H    [93mexit[m[8;9H[K[8;9H[?25h[?25l [95m1[m
+[93mfi[m[9;3H[K[10;1H[K[11;1H[93mcase[m [93m"[m[38;5;81m$1[m[93m"[m [93min[m[11;13H[K[12;1H    [93m''[m|*[38;5;224m[[m!0-9[38;5;224m][m*[93m)[m[12;17H[K[13;1H        [93mecho[m[95m [m[93m"[m[95mError: Argume[m[13;28H[K[13;28H[?25h[?25l[95mnt must be a non-negative integer.[m[93m"[m
+        [93mexit[m [95m1[m[14;15H[K[15;1H        [93m;;[m[15;11H[K[16;1He[16;2H[K[16;2H[?25h[?25l[93mesac[m[17;1H[K[18;1H[1m[96mn[m=[38;5;81m$1[m[18;5H[K[19;1H[1m[96mfact[m=[95m1[m[19;7H[K[20;1H[1m[96mi[m=[95m1[m[20;4H[K[21;1H[K[22;1H[93mwhile [[m [93m"[m[38;5;81m$i[m[93m"[m [93m-le[m [93m"[m[38;5;81m$n[m[93m"[m [93m]; do[m[22;28H[K[23;1H    [1m[96mfact[m=[38;5;81m$(([m[38;5;224mf[m[23;14H[K[23;14H[?25h[?25l[24;1H[K[1;23r[1;1H[4M[1;24r[19;14H[38;5;224mact * i[m[38;5;81m))[m
+    [1m[96mi[m=[38;5;81m$(([m[38;5;224mi + [m[95m1[m[38;5;81m))[m
+[93mdone
+
+echo[m[95m [m[93m"[m[38;5;81m$fact[m[93m"[m[24;55H27,12[9CBot[23;12H[?25h[?25l[24;45H~@k[23;12H[24;45H   [22;1H[24;56H6,0-1[22;1H[?25h[?25l[24;45H~@k[22;1H[24;45H   [21;4H[24;56H5,4  [21;4H[?25h[?25l[24;45H~@k[21;4H[24;45H   [20;12H[24;56H4,12[20;12H[?25h[?25l[24;45H~@k[20;12H[24;45H   [19;12H[38;5;81m[46m([8C)[m[24;56H3[19;12H[?25h[?25l[24;45H~@k[19;12H[24;45H   [18;12H[19;12H[38;5;81m([8C)[m[24;56H2[18;12H[?25h[?25l[24;45H~@k[18;12H[24;45H   [17;1H[24;56H1,0-1[17;1H[?25h[?25l[24;45H~@k[17;1H[24;45H   [16;3H[24;56H0,3  [16;3H[?25h[?25l[24;45H~@k[16;3H[24;45H   [15;6H[24;55H19,6[15;6H[?25h[?25l[24;45H~@k[15;6H[24;45H   [14;4H[24;56H8,4[14;4H[?25h[?25l[24;45H~@k[14;4H[24;45H   [13;1H[24;56H7,0-1[13;1H[?25h[?25l[24;45H~@k[13;1H[24;45H   [12;4H[24;56H6,4  [12;4H[?25h[?25l[24;45H~@k[12;4H[24;45H   [11;10H[24;56H5,10[11;10H[?25h[?25l[24;45H~@k[11;10H[24;45H   [10;12H[24;56H4,12[10;12H[?25h[?25l[24;45H~@k[10;12H[24;45H   [9;12H[24;56H3[9;12H[?25h[?25l[24;45H~@k[9;12H[24;45H   [8;12H[24;56H2[8;12H[?25h[?25l[24;45H~@k[8;12H[24;45H   [7;12H[24;56H1[7;12H[?25h[?25l[24;45H~@k[7;12H[24;45H   [6;1H[24;56H0,0-1[6;1H[?25h[?25l[24;45H~@k[6;1H[24;45H   [6;2H[1;23r[1;1H[L[1;24r[1;1H[96m# lab11[m[24;55H[K[24;55H9,2[11C75%[6;2H[?25h[?25l[24;45H~@k[6;2H[24;45H   [6;10H[1;23r[1;1H[L[1;24r[1;1H[96m# Your ID[m[24;55H[K[24;55H8,10[10C50%[6;10H[?25h[?25l[24;45H~@k[6;10H[24;45H   [6;12H[1;23r[1;1H[L[1;24r[1;1H[96m# Your Name[m[24;55H[K[24;55H7,12[10C25%[6;12H[?25h[?25l[24;45H~@k[6;12H[24;45H   [6;12H[1;23r[1;1H[L[1;24r[1;1H[96m#!/bin/bash[m[24;55H[K[24;55H6,12[10CTop[6;12H[?25h[?25l[24;45H~@k[6;12H[24;45H   [5;1H[24;55H5,0-1[5;1H[?25h[?25l[24;45H~@k[5;1H[24;45H   [4;7H[24;55H4,7  [4;7H[?25h[?25l[24;45H~@k[4;7H[24;45H   [3;9H[24;55H3,9[3;9H[?25h[?25l[24;45H~@k[3;9H[24;45H   [2;11H[24;55H2,11[2;11H[?25h[?25l[24;45H~@k[2;11H[24;45H   [1;11H[24;55H1[1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [1;11H[?25h[?25l[24;45H~@k[1;11H[24;45H   [2;11H[24;55H2[2;11H[?25h[?25l[24;45H~@k[2;11H[24;45H   [2;11H[?25h[?25l[24;45Hi[2;11H[24;45H [2;11H[24;1H[1m-- INSERT --[m[24;55H[K[24;55H2,11[10CTop[2;11H[?25h[?25l[96me[m[2;11H[K[24;58H0[2;10H[?25h[?25l[96me[m[2;10H[K[24;57H9 [2;9H[?25h[?25l[96me[m[2;9H[K[24;57H8[2;8H[?25h[?25l[96me[m[2;8H[K[24;57H7[2;7H[?25h[?25l[24;57H8[2;8H[?25h[?25l[2;7H[K[24;57H7[2;7H[?25h[?25l[2;6H[K[24;57H6[2;6H[?25h[?25l[2;5H[K[24;57H5[2;5H[?25h[?25l[2;4H[K[24;57H4[2;4H[?25h[?25l[2;3H[K[24;57H3[2;3H[?25h[?25l[96mA[m[24;57H4[2;4H[?25h[?25l[96mb[m[24;57H5[2;5H[?25h[?25l[96md[m[24;57H6[2;6H[?25h[?25l[96me[m[24;57H7[2;7H[?25h[?25l[96ml[m[24;57H8[2;8H[?25h[?25l[96mr[m[24;57H9[2;9H[?25h[?25l[96ma[m[24;57H10[2;10H[?25h[?25l[96mh[m[24;58H1[2;11H[?25h[?25l[96mm[m[24;58H2[2;12H[?25h[?25l[96ma[m[24;58H3[2;13H[?25h[?25l[96mn[m[24;58H4[2;14H[?25h[?25l[96m [m[24;58H5[2;15H[?25h[?25l[96mH[m[24;58H6[2;16H[?25h[?25l[96ma[m[24;58H7[2;17H[?25h[?25l[96mi[m[24;58H8[2;18H[?25h[?25l[96mt[m[24;58H9[2;19H[?25h[?25l[96mh[m[24;57H20[2;20H[?25h[?25l[96ma[m[24;58H1[2;21H[?25h[?25l[96mm[m[24;58H2[2;22H[?25h[?25l[96m [m[24;58H3[2;23H[?25h[?25l[24;55H3,10[3;10H[?25h[?25l[3;9H[K[24;57H9 [3;9H[?25h[?25l[3;8H[K[24;57H8[3;8H[?25h[?25l[3;7H[K[24;57H7[3;7H[?25h[?25l[3;6H[K[24;57H6[3;6H[?25h[?25l[3;5H[K[24;57H5[3;5H[?25h[?25l[3;4H[K[24;57H4[3;4H[?25h[?25l[3;3H[K[24;57H3[3;3H[?25h[?25l[96m2[m[24;57H4[3;4H[?25h[?25l[96m2[m[24;57H5[3;5H[?25h[?25l[96m4[m[24;57H6[3;6H[?25h[?25l[96m1[m[24;57H7[3;7H[?25h[?25l[96m1[m[24;57H8[3;8H[?25h[?25l[96m4[m[24;57H9[3;9H[?25h[?25l[96m8[m[24;57H10[3;10H[?25h[?25l[96m0[m[24;58H1[3;11H[?25h[?25l[96m7[m[24;58H2[3;12H[?25h[?25l[96m6[m[24;58H3[3;13H[?25h[?25l[96m`[m[24;58H4[3;14H[?25h[?25l[3;13H[K[24;58H3[3;13H[?25h[24;1H[K[3;12H[?25l[24;45H^[[3;12H[24;45H  [3;13H[24;55H3,12[10CTop[3;12H[?25h[?25l[24;45H:[3;12H[24;45H[K[24;1H:[?25hwq[?25l[?2004l[>4;m"script1.sh" [New] 27L, 373B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ git status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mscript1.sh[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ git add .
+[?2004l[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ git vo[K[Kci[Kommit -m "j[KLab10 factorial Abdeltaj[K[K[Krahman Haitham 2241148076"
+[?2004l[main f93c649] Lab10 factorial Abdelrahman Haitham 2241148076
+ 1 file changed, 27 insertions(+)
+ create mode 100644 script1.sh
+[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ git push
+[?2004lEnumerating objects: 4, done.
+Counting objects:  25% (1/4)Counting objects:  50% (2/4)Counting objects:  75% (3/4)Counting objects: 100% (4/4)Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects:  33% (1/3)Compressing objects:  66% (2/3)Compressing objects: 100% (3/3)Compressing objects: 100% (3/3), done.
+Writing objects:  33% (1/3)Writing objects:  66% (2/3)Writing objects: 100% (3/3)Writing objects: 100% (3/3), 549 bytes | 549.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To github.com:KUCS220/220-programming-in-c-and-unix-lab10-aabbdd200.git
+   725b33f..f93c649  main -> main
+[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ [7mvi script2.sh[27m[C[C[C[C[C[C[C[Cvi script2.sh
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;24r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[24;1H"script2.sh" [New][2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[2;1H[94m~                                                                       [3;1H~                                                                       [4;1H~                                                                       [5;1H~                                                                       [6;1H~                                                                       [7;1H~                                                                       [8;1H~                                                                       [9;1H~                                                                       [10;1H~                                                                       [11;1H~                                                                       [12;1H~                                                                       [13;1H~                                                                       [14;1H~                                                                       [15;1H~                                                                       [16;1H~                                                                       [17;1H~                                                                       [18;1H~                                                                       [19;1H~                                                                       [20;1H~                                                                       [21;1H~                                                                       [22;1H~                                                                       [23;1H~                                                                       [m[24;55H0,0-1[9CAll[1;1H[?25h[?4mP+q436f\P+q6b75\P+q6b64\P+q6b72\P+q6b6c\P+q2332\P+q2334\P+q2569\P+q2a37\P+q6b31\P$q q\[?12$p[?25l[24;45H0[1;1H[24;46H3[1;1H[24;47H0[1;1H[24;48H/[1;1H[24;49H0[1;1H[24;50Ha[1;1H[24;51H0[1;1H[24;52Ha[1;1H[24;53H/[1;1H[24;54H2[1;1H[24;45H          [1;1H[27m[23m[29m[m[H[2J[2;1H[94m~                                                                       [3;1H~                                                                       [4;1H~                                                                       [5;1H~                                                                       [6;1H~                                                                       [7;1H~                                                                       [8;1H~                                                                       [9;1H~                                                                       [10;1H~                                                                       [11;1H~                                                                       [12;1H~                                                                       [13;1H~                                                                       [14;1H~                                                                       [15;1H~                                                                       [16;1H~                                                                       [17;1H~                                                                       [18;1H~                                                                       [19;1H~                                                                       [20;1H~                                                                       [21;1H~                                                                       [22;1H~                                                                       [23;1H~                                                                       [m[24;55H0,0-1[9CAll"script2.sh" [New][1;1H[?25h[?25l[24;1H[1m-- INSERT --[m[24;14H[K[24;55H0,1[11CAll[24;1H[K[1;1Hvi script2.sh[24;55H1,13[10CAll[1;13H[?25h[?25l[24;45H~@k[1;13H[24;45H   [1;12H[24;58H2[1;12H[?25h[?25l[24;45H~@k[1;12H[24;45H   [1;13H[24;58H3[1;13H[?25h[?25l[24;45H~@k[1;13H[24;45H   [1;13H[?25h[?25l[24;45H~@k[1;13H[24;45H   [1;13H[?25h[?25l[24;45H~@k[1;13H[24;45H   [1;13H[?25h[?25l[24;45Hi[1;13H[24;45H [1;13H[24;1H[1m-- INSERT --[m[24;55H[K[24;55H1,13[10CAll[1;13H[?25h[?25lh[1;13H[K[24;58H2[1;12H[?25h[?25lh[1;12H[K[24;58H1[1;11H[?25h[?25lh[1;11H[K[24;58H0[1;10H[?25h[?25l[24;58H1[1;11H[?25h[?25l[1;10H[K[24;58H0[1;10H[?25h[?25l[1;9H[K[24;57H9 [1;9H[?25h[?25l[1;8H[K[24;57H8[1;8H[?25h[?25l[1;7H[K[24;57H7[1;7H[?25h[?25l[1;6H[K[24;57H6[1;6H[?25h[?25l[1;5H[K[24;57H5[1;5H[?25h[?25l[1;4H[K[24;57H4[1;4H[?25h[?25l[24;57H3[1;3H[?25h[?25l[1;2H[K[24;57H2[1;2H[?25h[?25l[1;1H[K[24;57H1[1;1H[?25h[?25l[96m#!/bin/bash
+# Your Name[m[2;12H[K[3;1H[96m# Your ID[m[3;10H[K[4;1H[96m# lab10[m[4;8H[K[5;1H[K[6;1H[93mif [[m [93m"[m[38;5;81m$#[m[93m"[m [93m-ne[m[6;14H[K[6;14H[?25h[?25l [95m2[m [93m];[m [93mthen[m
+    [93mecho[m[95m [m[93m"[m[95mError: Provide two file names.[m[93m"[m[7;42H[K[8;1H    [93mexit[m [8;10H[K[8;10H[?25h[?25l[95m1[m
+[93mfi[m[9;3H[K[10;1H[K[11;1H[93mif [[m [93m![m [93m-f[m [93m"[m[38;5;81m$1[m[93m"[m [93m][m [93m||[m [93m[[m [93m![m [93m-f[m [93m"[m[38;5;81m$2[m[93m"[m [93m];[m [93mthen[m[11;40H[K[12;1H    [93mecho[m[95m [m[93m"[m[95mError: [m[12;18H[K[12;18H[?25h[?25l[95mBoth arguments must be existing files.[m[93m"[m
+    [93mexit[m [95m1[m[13;11H[K[14;1H[93mfi[m[14;3H[K[15;1H[K[16;1H[1m[96mlines1[m=$[16;9H[K[16;9H[?25h[?25l[38;5;81m$([m[38;5;224mwc -l [m[93m<[m[38;5;224m [m[93m"[m[38;5;81m$1[m[93m"[m[38;5;81m)[m
+[1m[96mlines2[m=[38;5;81m$([m[38;5;224mwc -l [m[93m<[m[38;5;224m [m[93m"[m[38;5;81m$2[m[93m"[m[38;5;81m)[m[17;23H[K[18;1H[K[19;1H[93mecho[m[95m [m[93m"[m[38;5;81m$1[m[95m: [m[38;5;81m$lines1[m[95m lines[m[93m"[m[19;25H[K[19;25H[?25h[?25l
+[93mecho[m[95m [m[93m"[m[38;5;81m$2[m[95m: [m[38;5;81m$lines2[m[95m lines[m[93m"[m[20;25H[K[21;1H[K[22;1H[93mif [[m [93m"[m[38;5;81m$lines1[m[93m"[m [93m-gt[m [93m"[m[38;5;81m$lines2[m[93m"[m [93m];[m [93mthen[m[22;37H[K[22;37H[?25h[?25l
+    [93mecho[m[95m [m[93m"[m[38;5;81m$1[m[95m has more lines[m[93m"[m[23;29H[K[1;23r[23;1H
+[1;24r[23;1H[93melif[m [93m[[m [93m"[m[38;5;81m$lines2[m[93m"[m [93m-gt[m [93m"[m[38;5;81m$lines1[m[93m"[m [93m];[m[24;11H[1m(paste) --[m[24;55H[K[23;34H[?25h[?25l [93mthen[23;24H[?25h[?25l[1;23r[m[1;1H[4M[1;24r[20;5H[93mecho[m[95m [m[93m"[m[38;5;81m$2[m[95m has more lines[m[93m"
+else
+[m    [93mecho[m[95m [m[93m"[m[95mBoth files have the same number of lines[m[93m"
+fi[m[24;11H[1m--a[m[24;13H[K[24;55H28,3[10CBot[23;3H[?25h[?25l[24;56H5[20;3H[?25h[?25l[24;55H16[11;3H[?25h[?25l[1;23r[1;1H[5L[1;24r[1;1H[96m#!/bin/bash
+# Your Name
+# Your ID
+# lab10[m[24;55H[K[24;55H1,3[11CTop[1;3H[?25hO[?25l[24;45H^[[1;3H[24;47HO[1;3H[24;45H   [1;3H[96m/[?25h[mO[?25l[24;45H^[[1;3H[24;47HO[1;3H[24;45H   [1;3H[96m/[?25h[mO[?25l[24;45H^[[1;3H[24;47HO[1;3H[24;45H   [1;3H[96m/[?25h[mO[?25l[24;45H^[[1;3H[24;47HO[1;3H[24;45H   [1;3H[96m/[?25h[mO[?25l[24;45H^[[1;3H[24;47HO[1;3H[24;45H   [1;3H[96m/[?25h[?25l[m[24;55H2[2;3H[?25h[?25l[24;57H4[2;4H[?25h[?25l[24;57H5[2;5H[?25h[?25l[24;57H6[2;6H[?25h[?25l[24;57H7[2;7H[?25h[?25l[24;57H8[2;8H[?25h[?25l[24;57H9[2;9H[?25h[?25l[24;57H10[2;10H[?25h[?25l[24;58H1[2;11H[?25h[?25l[24;58H2[2;12H[?25h[?25l[2;11H[K[24;58H1[2;11H[?25h[?25l[2;10H[K[24;58H0[2;10H[?25h[?25l[2;9H[K[24;57H9 [2;9H[?25h[?25l[2;8H[K[24;57H8[2;8H[?25h[?25l[2;7H[K[24;57H7[2;7H[?25h[?25l[2;6H[K[24;57H6[2;6H[?25h[?25l[2;5H[K[24;57H5[2;5H[?25h[?25l[2;4H[K[24;57H4[2;4H[?25h[?25l[2;3H[K[24;57H3[2;3H[?25h[?25l[96mA[m[24;57H4[2;4H[?25h[?25l[96mb[m[24;57H5[2;5H[?25h[?25l[96md[m[24;57H6[2;6H[?25h[?25l[96me[m[24;57H7[2;7H[?25h[?25l[96ml[m[24;57H8[2;8H[?25h[?25l[96mt[m[24;57H9[2;9H[?25h[?25l[2;8H[K[24;57H8[2;8H[?25h[?25l[96mr[m[24;57H9[2;9H[?25h[?25l[96ma[m[24;57H10[2;10H[?25h[?25l[96mh[m[24;58H1[2;11H[?25h[?25l[96mm[m[24;58H2[2;12H[?25h[?25l[96ma[m[24;58H3[2;13H[?25h[?25l[96mn[m[24;58H4[2;14H[?25h[?25l[96m [m[24;58H5[2;15H[?25h[?25l[96mH[m[24;58H6[2;16H[?25h[?25l[96ma[m[24;58H7[2;17H[?25h[?25l[96mi[m[24;58H8[2;18H[?25h[?25l[96mt[m[24;58H9[2;19H[?25h[?25l[96mh[m[24;57H20[2;20H[?25h[?25l[96ma[m[24;58H1[2;21H[?25h[?25l[96mm[m[24;58H2[2;22H[?25h[?25l[96m [m[24;58H3[2;23H[?25h[?25l[24;55H3,10[3;10H[?25h[?25l[3;9H[K[24;57H9 [3;9H[?25h[?25l[3;8H[K[24;57H8[3;8H[?25h[?25l[3;7H[K[24;57H7[3;7H[?25h[?25l[3;6H[K[24;57H6[3;6H[?25h[?25l[3;5H[K[24;57H5[3;5H[?25h[?25l[3;4H[K[24;57H4[3;4H[?25h[?25l[3;3H[K[24;57H3[3;3H[?25h[?25l[96m2[m[24;57H4[3;4H[?25h[?25l[96m2[m[24;57H5[3;5H[?25h[?25l[96m4[m[24;57H6[3;6H[?25h[?25l[96m1[m[24;57H7[3;7H[?25h[?25l[96m1[m[24;57H8[3;8H[?25h[?25l[96m4[m[24;57H9[3;9H[?25h[?25l[96m8[m[24;57H10[3;10H[?25h[?25l[96m0[m[24;58H1[3;11H[?25h[?25l[96m7[m[24;58H2[3;12H[?25h[?25l[96m6[m[24;58H3[3;13H[?25h[24;1H[K[3;12H[?25l[24;45H^[[3;12H[24;45H  [3;13H[24;55H3,12[10CTop[3;12H[?25h[?25l[24;45Hw[3;12H[24;45H [4;1H[24;55H4,1 [4;1H[?25h[?25l[24;45H^[[4;1H[24;45H  [4;1H[24;45H^[[4;1H[24;45H  [4;1H[?25h[?25l[24;45H:[4;1H[24;45H[K[24;1H:[?25hwq[?25l[?2004l[>4;m"script2.sh" [New] 28L, 542B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ vi script2.sh[C[C[C[C[C[C[C[C[5Pgit pushcommit -m "Lab10 factorial Abdelrahman Haitham 2241148076"[C[C[C[C[C[C[C[C[C[C[C[Cpush[Kcommit -m "Lab10 factorial Abdelrahman Haitham 2241148076"[C[C[C[C[C[C[C[C[C[C[C[Cadd .[Kstatus[C[C[C[C[C[C[C[Cvi script1.sh[C[C[C[C[C[C[C[C[3Pgit status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mscript2.sh[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ git status[C[C[C[C[C[C[C[Cvi script2.sh[C[C[C[C[C[C[C[C[5Pgit pushcommit -m "Lab10 factorial Abdelrahman Haitham 2241148076"[C[C[C[C[C[C[C[C[C[C[C[Cpush[Kcommit -m "Lab10 factorial Abdelrahman Haitham 2241148076"[K[K6"[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@f[1@i[1@l[1@r[C[1@ [1P[1P[1@e[C[1@ [C[C
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mscript2.sh[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ gi [Kt pi[Kush
+[?2004lEverything up-to-date
+[?2004habdi_2006@abdi06:~/Desktop/cs220/220-programming-in-c-and-unix-lab10-aabbdd200$ exit
+[?2004lexit
+
+Script done on 2026-11-30 12:57:55+00:00 [COMMAND_EXIT_CODE="0"]
